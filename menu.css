@@ -1,0 +1,17 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Inline Example */
+.inline-menu a {
+  display: inline;
+  background-color: #24f544;
+  color: white;
+  padding: 5px;
+  margin: 5px;
+  text-decoration: none;
+}
+
+
